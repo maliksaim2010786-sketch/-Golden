@@ -1,0 +1,6 @@
+{
+  "name": "Golden Palm Marquee & Farmhouse Faisalabad",
+  "description": "Official luxury venue website for Golden Palm Marquee & Farmhouse on Main Samundri Road, Faisalabad. Features hall & lawn capacities, interactive menu calculator, date availability checker, booking request form, photo gallery, and complete facility guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
